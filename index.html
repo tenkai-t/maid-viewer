@@ -61,7 +61,7 @@
 
 <div id="stage">
   <model-viewer id="mv"
-    src="maid.glb?v=20261129-5"
+    src="maid.glb?v=20261129-6"
     autoplay
     camera-controls
     touch-action="pan-y"
@@ -127,7 +127,7 @@
       subtitle.textContent = '歩く姿をスマホで見られます';
       btnWalk.style.display = '';
       mv.autoRotate = spin;
-      mv.src = 'maid.glb?v=20261129-5';
+      mv.src = 'maid.glb?v=20261129-6';
       mv.setAttribute('autoplay', '');
       walking = true;
       btnWalk.textContent = '⏸ 歩くのを止める';
@@ -136,7 +136,7 @@
       subtitle.textContent = '元のイラストから作った立ち姿です（歩きません）';
       btnWalk.style.display = 'none';
       mv.removeAttribute('autoplay');
-      mv.src = 'maid2.glb?v=20261129-5';
+      mv.src = 'maid2.glb?v=20261129-6';
       mv.autoRotate = true;   // 元絵版は自動回転でぐるっと見せる
       btnSpin.classList.add('on');
       spin = true;
